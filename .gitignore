@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables (NEVER commit secrets)
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Generated Datasets (can be re-generated)
+dataset/*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Distribution
+dist/
+build/
